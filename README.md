@@ -25,8 +25,7 @@ python -m streamlit run app.py
 
 ### Using the app
 1. Paste a health webpage URL and click **Check page**. Three cards appear, each with a color, a label and bullet-point reasons.
-2. If a site blocks automated downloads (you will see "Could not fetch page"), open the page in your browser, save it
-   (Ctrl+S, "Webpage, HTML only"), open the file in a text editor, and paste the HTML into the second box.
+2. If a site blocks automated downloads (you will see "Could not fetch page"), open the page in your browser and press Ctrl+U (view source). Click in that tab, press Ctrl+A then Ctrl+C, then paste into the HTML box in the app. Keep the page's URL filled in the top box too, because the domain checks use it. Copy from the view-source tab, not from the normal page, which only copies the visible text. (Alternatively, save the page with Ctrl+S, "Webpage, HTML only", and paste the file's contents.)
 3. Colors: green is a good sign, yellow is mixed, red is a warning. For **Commercial intent** the colors are reversed
    (Low = green, High = red).
 
