@@ -1,0 +1,16 @@
+url,topic,source_type,label,notes
+https://my.clevelandclinic.org/health/drugs/20168-ibuprofen-capsules-or-tablets,ibuprofen,hospital,credible,Non-profit academic medical center; drug monograph
+https://www.nhs.uk/medicines/ibuprofen-for-adults/about-ibuprofen-for-adults,ibuprofen,government,credible,UK NHS
+https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes,diabetes,government,credible,NIH institute; expert-reviewed
+https://www.cdc.gov/diabetes/basics/diabetes.html,diabetes,government,credible,CDC
+https://www.hopkinsmedicine.org/health/healthy-sleep/sleep-science/melatonin-for-sleep-does-it-work,melatonin,hospital,credible,Academic medical center; domain is .org so tests unrecognized-institution limit
+https://livescience.com/42205-ibuprofen.html,ibuprofen,science_media,mixed,Ad-supported general science media; cites FDA
+https://www.News-Medical.net/health/Ibuprofen-Mechanism.aspx,ibuprofen,health_media,mixed,Ad-supported medical news site
+https://plushcare.com/diabetes-treatment-online,diabetes,telehealth_company,mixed,Telehealth service page; sells care (close call vs not_credible)
+https://www.healthtap.com/what-we-treat/online-type-2-diabetes/,diabetes,telehealth_company,mixed,Telehealth service page with named MD (close call)
+https://www.healthline.com/nutrition/melatonin,melatonin,health_media,mixed,Ad-supported; same site as a dev-set page
+https://thedailyworld.com/?p=81986,ibuprofen,sponsored_content,not_credible,Supplement 'review' repeating claim it is better than ibuprofen
+https://www.walmart.com/ip/125741930,ibuprofen,retail_listing,not_credible,Product listing: 'Stop pain now... Guaranteed'
+https://www.bellevuereporter.com/?p=57316,diabetes,sponsored_content,not_credible,Advertorial: Blood Sugar Blaster; order via official website
+https://www.southwhidbeyrecord.com/?p=95007,diabetes,sponsored_content,not_credible,"Advertorial: GlycoBalance; money-back guarantee, order now"
+https://www.walmart.com/ip/Quality-of-Life-Labs-Melatonin-SR-5-mg-30-Vegicaps/578795952,melatonin,retail_listing,not_credible,Product listing

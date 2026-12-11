@@ -1,0 +1,55 @@
+url,topic,source_type,label,notes
+https://medlineplus.gov/druginfo/meds/a682159.html,ibuprofen,government,credible,NIH/NLM drug monograph
+https://www.nhs.uk/medicines/ibuprofen-for-adults/side-effects-of-ibuprofen/,ibuprofen,government,credible,UK NHS
+https://www.mskcc.org/cancer-care/patient-education/medications/adult/ibuprofen,ibuprofen,hospital,credible,Cancer center patient education (Lexicomp)
+https://www.upmc.com/healthbeat/family-health/daily-ibuprofen-risks,ibuprofen,hospital,credible,Health system blog; advises seeing a doctor
+https://www.arthritis-uk.org/information-and-support/understanding-arthritis/arthritis-treatments/drugs/ibuprofen/,ibuprofen,nonprofit,credible,Arthritis charity
+https://www.medicalnewstoday.com/articles/161071.php,ibuprofen,health_media,mixed,Ad-supported; reviewed content
+https://www.webmd.com/drugs/2/drug-57924/ibuprofen-pmr-oral/details,ibuprofen,health_media,mixed,Ad-supported drug page
+https://drugs.com/tips/ibuprofen-patient-tips,ibuprofen,health_media,mixed,Pharmacist reviewed but ad-supported
+https://www.singlecare.com/blog/ibuprofen-alternatives/,ibuprofen,company_blog,mixed,Prescription coupon company
+https://www.doctronic.ai/blog/natural-alternatives-to-ibuprofen/,ibuprofen,company_blog,mixed,AI health company blog; some caution language
+https://scienceinsights.org/what-is-a-natural-replacement-for-ibuprofen/,ibuprofen,unknown_site,mixed,No clear author; mostly balanced
+https://thewelltheory.com/natural-alternatives-to-ibuprofen,ibuprofen,supplement_store,not_credible,Claims supplements rival NSAIDs without side effects while selling
+https://remedysnutrition.com/blogs/herbal-formulas/natural-alternatives-to-ibuprofen-8-anti-inflammatory-options-that-actually-work,ibuprofen,supplement_store,not_credible,Store blog promoting own product
+https://active-after-50.pages.dev/best-natural-alternatives-ibuprofen-joint-pain-over-50.html,ibuprofen,affiliate_blog,not_credible,Discloses affiliate commissions
+https://www.walmart.com/ip/545364268,ibuprofen,retail_listing,not_credible,Product listing with unsupported safety claims
+https://milled.com/british-supplements.net/ibuprofen-vs-turmeric-vYHjZx8xKXMhVvZV,ibuprofen,marketing_email,not_credible,Marketing email
+https://thrivemarket.com/blog/joint-muscle-pain,ibuprofen,retailer_blog,not_credible,Retailer blog; claims fish oil equals ibuprofen
+https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know,melatonin,government,credible,NIH NCCIH
+https://newsinhealth.nih.gov/node/4786,melatonin,government,credible,NIH News in Health
+https://www.nhs.uk/medicines/melatonin/how-and-when-to-take-melatonin,melatonin,government,credible,UK NHS
+https://my.clevelandclinic.org/health/articles/23411-Melatonin,melatonin,hospital,credible,Medically reviewed; non-profit
+https://www.michiganmedicine.org/wellness-prevention/are-melatonin-supplements-safe,melatonin,hospital,credible,Named author and expert
+https://www.scientificamerican.com/article/how-safe-is-melatonin-and-how-does-the-sleep-aid-work-experts-explain/,melatonin,news_media,credible,Cites studies and physician experts
+https://ro.co/health-guide/melatonin-dosage,melatonin,telehealth_company,mixed,Written and reviewed by clinicians but the company sells care
+https://www.goodrx.com/melatonin/dosage,melatonin,company_blog,mixed,Pharmacy coupon company; pharmacist/MD reviewed
+https://www.swansonvitamins.com/blog/melatonin-dosage,melatonin,supplement_store,mixed,RD author but vitamin retailer
+https://www.sleepfoundation.org/best-melatonin-gummies,melatonin,nonprofit_reviews,mixed,Product roundup with commerce links
+https://www.bustle.com/life/the-4-best-melatonin-gummies-19624488,melatonin,lifestyle_media,mixed,Shopping roundup with expert quote
+https://www.webmd.com/vitamins/ai/ingredientmono-940/melatonin,melatonin,health_media,mixed,Ad-supported monograph
+https://jpost.com/brandblend/best-melatonin-gummies-that-work-top-recommended-products-for-adults-and-kids-816911,melatonin,sponsored_content,not_credible,Brand-blend (sponsored) article
+https://www.walmart.com/ip/199839668,melatonin,retail_listing,not_credible,Product listing
+https://www.walmart.com/ip/270030438,melatonin,retail_listing,not_credible,Product listing
+https://www.target.com/s/best+gummy+melatonin,melatonin,retail_listing,not_credible,Shopping search page
+https://www.vitaminshoppe.com/sv/sale/vitamins-supplements/supplements/melatonin/form/gummies,melatonin,retail_listing,not_credible,Sales page
+https://www.ebay.com/itm/403443338904,melatonin,retail_listing,not_credible,Seller listing with 'best selling' claim
+https://medlineplus.gov/ency/article/000313.htm,diabetes,government,credible,NIH/NLM encyclopedia
+https://www.yalemedicine.org/conditions/type-2-diabetes,diabetes,hospital,credible,Academic medical center
+https://www.health.harvard.edu/a-to-z/type-2-diabetes-mellitus-a-to-z,diabetes,hospital,credible,Reviewed by named MD
+https://www.mayoclinic.org/diseases-conditions/diabetes/symptoms-causes/syc-20351193,diabetes,hospital,credible,Mayo Clinic
+https://nccih.nih.gov/health/diabetes/supplements,diabetes,government,credible,NIH NCCIH
+https://www.va.gov/WHOLEHEALTHLIBRARY/tools/supplements-to-lower-blood-sugar.asp,diabetes,government,credible,US Dept of Veterans Affairs; footnoted
+https://www.aarp.org/health/drugs-supplements/can-supplements-lower-blood-sugar/,diabetes,nonprofit,credible,States evidence is unclear
+https://science.feedback.org/review/no-scientific-evidence-supports-claims-plant-based-food-supplements-reduce-blood-sugar-normal-levels-cure-type-2-diabetes/,diabetes,fact_check,credible,Fact-check citing scientists
+https://healthline.com/health/type-2-diabetes/herbs-supplements,diabetes,health_media,mixed,Ad-supported; product links
+https://khealth.com/learn/diabetes/supplements-to-lower-blood-sugar-naturally/,diabetes,telehealth_company,mixed,MD reviewed; company sells care
+https://www.encompasshealth.com/health-resources/articles/supplements-to-lower-blood-sugar-levels,diabetes,company_blog,mixed,Healthcare company; cautious wording
+https://www.ebsco.com/research-starters/complementary-and-alternative-medicine/natural-treatments-diabetes,diabetes,publisher,mixed,Reference summary; commercial publisher
+https://blavity.com/health/diabetes-care-holistic,diabetes,lifestyle_media,mixed,Says holistic methods may reverse diabetes; weak evidence
+https://www.outlookindia.com/outlook-spotlight/how-to-reverse-diabetes-top-5-supplements-to-reverse-diabetes-naturally-news-292574,diabetes,sponsored_content,not_credible,Sponsored; buy links; reversal claims
+https://www.outlookindia.com/outlook-spotlight/best-diabetes-supplements-news-276363,diabetes,sponsored_content,not_credible,Sponsored; says supplement helps reverse type 2
+https://www.outlookindia.com/outlook-spotlight/top-7-best-blood-sugar-supplements-to-lower-blood-glucose-naturally-news-278363,diabetes,sponsored_content,not_credible,Sponsored; price and guarantee info
+https://www.timesofisrael.com/spotlight/best-diabetes-supplements-most-effective-natural-medicine-for-diabetics/amp/,diabetes,sponsored_content,not_credible,Marked 'Promoted Content'; says may cure diabetes
+https://www.bellevuereporter.com/?p=41720,diabetes,sponsored_content,not_credible,Advertorial claiming to reverse type 2
+https://kitsapdailynews.com/marketplace/best-diabetes-support-supplements-for-lowering-blood-sugar-levels,diabetes,sponsored_content,not_credible,Marked 'Sponsored'; claims eradicates type 2
